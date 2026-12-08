@@ -5,6 +5,9 @@ on:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    env:
+      KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+      KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
     steps:
       - uses: actions/setup-java@v4
         with:
@@ -17,14 +20,14 @@ jobs:
         run: |
           set -e
           mkdir -p app/src/main/assets app app/src/main app/src/main/java/com/skipplayer app/src/main/res/drawable app/src/main/res/mipmap-anydpi-v26 app/src/main/res/values
-          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > skip.keystore
+          echo "$KEYSTORE_B64" | base64 -d > skip.keystore
           cat > app/build.gradle <<'ENDFILE'
           plugins { id "com.android.application" }
           android {
               namespace "com.skipplayer"
               compileSdk 35
               defaultConfig { applicationId "com.skipplayer"; minSdk 26; targetSdk 34; versionCode 10702; versionName "1.7.2" }
-              signingConfigs { debug { storeFile file("../skip.keystore"); storePassword "${{ secrets.KEYSTORE_PASSWORD }}"; keyAlias "skip"; keyPassword "${{ secrets.KEYSTORE_PASSWORD }}" } }
+              signingConfigs { debug { storeFile file("../skip.keystore"); storePassword System.getenv("KEYSTORE_PASSWORD"); keyAlias "skip"; keyPassword System.getenv("KEYSTORE_PASSWORD") } }
               compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
               androidResources { noCompress "tflite" }
           }
