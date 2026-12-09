@@ -6464,1100 +6464,211 @@ jobs:
               }
           }
           ENDFILE
-          cat > app/src/main/res/drawable/ic_add.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M19,13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_check.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M9,16.17L4.83,12l-1.42,1.41L9,19 21,7l-1.41,-1.41z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_checked.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM10,17l-5,-5 1.41,-1.41L10,14.17l7.59,-7.59L19,8l-9,9z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_chevron.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M10,6L8.59,7.41 13.17,12l-4.58,4.59L10,18l6,-6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_circle.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_clock.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM12,20c-4.42,0 -8,-3.58 -8,-8s3.58,-8 8,-8 8,3.58 8,8 -3.58,8 -8,8zM12.5,7H11v6l5.25,3.15 0.75,-1.23 -4.5,-2.67z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_close.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M19,6.41L17.59,5 12,10.59 6.41,5 5,6.41 10.59,12 5,17.59 6.41,19 12,13.41 17.59,19 19,17.59 13.41,12z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_down.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M16.59,8.59L12,13.17 7.41,8.59 6,10l6,6 6,-6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_edit.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M3,17.25V21h3.75L17.81,9.94l-3.75,-3.75L3,17.25zM20.71,7.04c0.39,-0.39 0.39,-1.02 0,-1.41l-2.34,-2.34c-0.39,-0.39 -1.02,-0.39 -1.41,0l-1.83,1.83 3.75,3.75 1.83,-1.83z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_folder.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M10,4H4c-1.1,0 -1.99,0.9 -1.99,2L2,18c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V8c0,-1.1 -0.9,-2 -2,-2h-8l-2,-2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_heart.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,21.35l-1.45,-1.32C5.4,15.36 2,12.28 2,8.5 2,5.42 4.42,3 7.5,3c1.74,0 3.41,0.81 4.5,2.09C13.09,3.81 14.76,3 16.5,3 19.58,3 22,5.42 22,8.5c0,3.78 -3.4,6.86 -8.55,11.54z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_heart_off.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" android:pathData="M12,21.35l-1.45,-1.32C5.4,15.36 2,12.28 2,8.5 2,5.42 4.42,3 7.5,3c1.74,0 3.41,0.81 4.5,2.09C13.09,3.81 14.76,3 16.5,3 19.58,3 22,5.42 22,8.5c0,3.78 -3.4,6.86 -8.55,11.54z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_info.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2zM13,17h-2v-6h2v6zM13,9h-2V7h2v2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_launcher_fg.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FFFFFF" android:pathData="M50,30v31.600c-1.800,-1 -3.800,-1.600 -6,-1.600c-6.600,0 -12,4.900 -12,11s5.400,11 12,11s12,-4.900 12,-11V43h18V30z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_linear.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,4l-1.41,1.41L16.17,11H4v2h12.17l-5.58,5.59L12,20l8,-8z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_locate.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,8c-2.21,0 -4,1.79 -4,4s1.79,4 4,4 4,-1.79 4,-4 -1.79,-4 -4,-4zM20.94,11c-0.46,-4.17 -3.77,-7.48 -7.94,-7.94V1h-2v2.06C6.83,3.52 3.52,6.83 3.06,11H1v2h2.06c0.46,4.17 3.77,7.48 7.94,7.94V23h2v-2.06c4.17,-0.46 7.48,-3.77 7.94,-7.94H23v-2h-2.06zM12,19c-3.87,0 -7,-3.13 -7,-7s3.13,-7 7,-7 7,3.13 7,7 -3.13,7 -7,7z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_more.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,8c1.1,0 2,-0.9 2,-2s-0.9,-2 -2,-2 -2,0.9 -2,2 0.9,2 2,2zM12,10c-1.1,0 -2,0.9 -2,2s0.9,2 2,2 2,-0.9 2,-2 -0.9,-2 -2,-2zM12,16c-1.1,0 -2,0.9 -2,2s0.9,2 2,2 2,-0.9 2,-2 -0.9,-2 -2,-2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_next.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M6,18l8.5,-6L6,6v12zM16,6v12h2V6h-2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_note.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,3v10.55c-0.59,-0.34 -1.27,-0.55 -2,-0.55 -2.21,0 -4,1.79 -4,4s1.79,4 4,4 4,-1.79 4,-4V7h4V3h-6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_pause.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M6,19h4V5H6v14zM14,5v14h4V5h-4z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_play.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M8,5v14l11,-7z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_prev.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M6,6h2v12H6zM9.5,12l8.5,6V6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_queue.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M15,6H3v2h12V6zM15,10H3v2h12v-2zM3,16h8v-2H3v2zM17,6v8.18C16.69,14.07 16.35,14 16,14c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3V8h3V6h-5z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_repeat.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M7,7h10v3l4,-4 -4,-4v3H5v6h2V7zM17,17H7v-3l-4,4 4,4v-3h12v-6h-2v4zM13,15V9h-1l-2,1v1h1.5v4H13z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_search.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M15.5,14h-0.79l-0.28,-0.27C15.41,12.59 16,11.11 16,9.5 16,5.91 13.09,3 9.5,3S3,5.91 3,9.5 5.91,16 9.5,16c1.61,0 3.09,-0.59 4.23,-1.57l0.27,0.28v0.79l5,4.99L20.49,19l-4.99,-5zM9.5,14C7.01,14 5,11.99 5,9.5S7.01,5 9.5,5 14,7.01 14,9.5 11.99,14 9.5,14z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_settings.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M19.14,12.94c0.04,-0.3 0.06,-0.61 0.06,-0.94c0,-0.32 -0.02,-0.64 -0.07,-0.94l2.03,-1.58c0.18,-0.14 0.23,-0.41 0.12,-0.61l-1.92,-3.32c-0.12,-0.22 -0.37,-0.29 -0.59,-0.22l-2.39,0.96c-0.5,-0.38 -1.03,-0.7 -1.62,-0.94L14.4,2.81c-0.04,-0.24 -0.24,-0.41 -0.48,-0.41h-3.84c-0.24,0 -0.43,0.17 -0.47,0.41L9.25,5.35C8.66,5.59 8.12,5.92 7.63,6.29L5.24,5.33c-0.22,-0.08 -0.47,0 -0.59,0.22L2.74,8.87C2.62,9.08 2.66,9.34 2.86,9.48l2.03,1.58C4.84,11.36 4.8,11.69 4.8,12s0.02,0.64 0.07,0.94l-2.03,1.58c-0.18,0.14 -0.23,0.41 -0.12,0.61l1.92,3.32c0.12,0.22 0.37,0.29 0.59,0.22l2.39,-0.96c0.5,0.38 1.03,0.7 1.62,0.94l0.36,2.54c0.05,0.24 0.24,0.41 0.48,0.41h3.84c0.24,0 0.44,-0.17 0.47,-0.41l0.36,-2.54c0.59,-0.24 1.13,-0.56 1.62,-0.94l2.39,0.96c0.22,0.08 0.47,0 0.59,-0.22l1.92,-3.32c0.12,-0.22 0.07,-0.47 -0.12,-0.61L19.14,12.94zM12,15.6c-1.98,0 -3.6,-1.62 -3.6,-3.6s1.62,-3.6 3.6,-3.6s3.6,1.62 3.6,3.6S13.98,15.6 12,15.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_shuffle.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M10.59,9.17L5.41,4 4,5.41l5.17,5.17 1.42,-1.41zM14.5,4l2.04,2.04L4,18.59 5.41,20 17.96,7.46 20,9.5V4h-5.5zM14.83,13.41l-1.41,1.41 3.13,3.13L14.5,20H20v-5.5l-2.04,2.04 -3.13,-3.13z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_sleep.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,3a9,9 0,1 0,9 9c0,-0.46 -0.04,-0.92 -0.1,-1.36a5.389,5.389 0,0 1,-4.4 2.26,5.403 5.403,0 0,1 -3.14,-9.8c-0.44,-0.06 -0.9,-0.1 -1.36,-0.1z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_playback.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M4.5,6.2L4.5,17.8L13.4,12z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M17,6.2v11.6M20.4,6.2v11.6"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_wave.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M2.5,12c1.8,-7 3.4,-7 5,-1.5s3,6 4.5,0 3,-7.5 4.5,-1.5 2.4,4.5 3,3"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_mode.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12,3.5a8.5,8.5 0,1 0,0.01 0z"/>
-            <path android:fillColor="#FFFFFF" android:pathData="M12,6.2a5.8,5.8 0,0 1,0 11.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_lyrics.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6.5,4h11a3,3 0,0 1,3 3v6.2a3,3 0,0 1,-3 3h-5.2l-4,3.4v-3.4h-1.8a3,3 0,0 1,-3 -3v-6.2a3,3 0,0 1,3 -3z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,8.6h8M8,12h5"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_eq.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6,4v7M6,17v3M12,4v1M12,11v9M18,4v9M18,19v1"/>
-            <path android:fillColor="#FFFFFF" android:pathData="M6,14a2.4,2.4 0,1 0,0.01 0zM12,8a2.4,2.4 0,1 0,0.01 0zM18,16a2.4,2.4 0,1 0,0.01 0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_sleep.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12,3a9,9 0,1 0,9 9c0,-0.46 -0.04,-0.92 -0.1,-1.36a5.4,5.4 0,0 1,-4.4 2.26,5.4 5.4 0,0 1,-3.14,-9.8c-0.44,-0.06 -0.9,-0.1 -1.36,-0.1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.0" android:strokeColor="#FFFFFF" android:strokeWidth="1.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M18.2,3l0.8,2 2,0.8 -2,0.8 -0.8,2 -0.8,-2 -2,-0.8 2,-0.8z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_cfg_icon.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M5.5,4h4a1.5,1.5 0,0 1,1.5 1.5v4a1.5,1.5 0,0 1,-1.5 1.5h-4a1.5,1.5 0,0 1,-1.5 -1.5v-4a1.5,1.5 0,0 1,1.5 -1.5z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M14.5,4h4a1.5,1.5 0,0 1,1.5 1.5v4a1.5,1.5 0,0 1,-1.5 1.5h-4a1.5,1.5 0,0 1,-1.5 -1.5v-4a1.5,1.5 0,0 1,1.5 -1.5z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M5.5,13h4a1.5,1.5 0,0 1,1.5 1.5v4a1.5,1.5 0,0 1,-1.5 1.5h-4a1.5,1.5 0,0 1,-1.5 -1.5v-4a1.5,1.5 0,0 1,1.5 -1.5z"/>
-            <path android:fillColor="#FFFFFF" android:pathData="M14.5,13h4a1.5,1.5 0,0 1,1.5 1.5v4a1.5,1.5 0,0 1,-1.5 1.5h-4a1.5,1.5 0,0 1,-1.5 -1.5v-4a1.5,1.5 0,0 1,1.5 -1.5z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_sort.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3,6h9M3,12h6M3,18h3"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M17,5.5v13M14.2,8.3L17,5.5l2.8,2.8M14.2,15.7L17,18.5l2.8,-2.8"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_theme.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M12,22c5.52,0 10,-4.48 10,-10S17.52,2 12,2 2,6.48 2,12s4.48,10 10,10zM13,4.07c3.94,0.49 7,3.85 7,7.93s-3.05,7.44 -7,7.93V4.07z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_trash.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M6,19c0,1.1 0.9,2 2,2h8c1.1,0 2,-0.9 2,-2V7H6v12zM19,4h-3.5l-1,-1h-5l-1,1H5v2h14V4z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_trending.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M16,6l2.29,2.29 -4.88,4.88 -4,-4L2,16.59 3.41,18l6,-6 4,4 6.3,-6.29L22,12V6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/icon_bg"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_wave.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FFFFFF"  android:pathData="M28,46h6v16h-6z M40,37h6v34h-6z M52,29h6v50h-6z M64,39h6v30h-6z M76,44h6v20h-6z "/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_vinyl.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M54,26a28,28 0 1,0 0.01,0z M54,46a8,8 0 1,1 -0.01,0z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M54,51a3,3 0 1,0 0.01,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_w.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FFFFFF"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_w.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_0.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#6C4CF1" android:endColor="#9B83FF"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_0.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#6C4CF1"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_0.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#6C4CF1" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#6C4CF1"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_1.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#2F80ED" android:endColor="#6FB1FF"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_1.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#2F80ED"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_1.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#2F80ED" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#2F80ED"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_2.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#27AE60" android:endColor="#6FE39A"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_2.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#27AE60"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_2.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#27AE60" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#27AE60"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_3.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#F2994A" android:endColor="#FFC37A"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_3.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#F2994A"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_3.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#F2994A" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#F2994A"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_4.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#EB5757" android:endColor="#FF8F8F"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_4.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#EB5757"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_4.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#EB5757" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#EB5757"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_5.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#FF5CA8" android:endColor="#FF9BCB"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_5.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FF5CA8"  android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_5.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#FF5CA8" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#FF5CA8"  android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i1.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_1"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i2.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_2"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i3.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_3"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i4.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_4"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i5.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_5"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i6.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_0"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i7.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_1"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i8.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_2"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i9.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_3"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i10.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_4"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i11.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_5"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i12.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_0"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i13.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_1"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i14.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_2"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i15.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_3"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i16.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_4"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i17.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_5"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i18.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_0"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i19.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_1"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i20.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_2"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i21.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_3"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i22.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_4"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i23.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_5"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i24.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_0"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i25.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_1"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i26.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_2"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i27.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_3"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i28.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_4"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i29.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_5"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/drawable/ib_glow_6.xml <<'ENDFILE'
-          <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle"><gradient android:angle="45" android:startColor="#000000" android:endColor="#4A4A54"/></shape>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_play_6.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:fillColor="#FFFFFF" android:pathData="M43,32L43,76L79,54Z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/if_phones_6.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-            <path android:strokeColor="#111111" android:strokeWidth="6" android:strokeLineCap="round" android:fillColor="#00000000" android:pathData="M30,64C30,36 78,36 78,64"/>
-            <path android:fillColor="#111111" android:pathData="M26,60h10v20h-10z M72,60h10v20h-10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i30.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_6"/>
-            <foreground android:drawable="@drawable/ic_launcher_fg"/>
-            <monochrome android:drawable="@drawable/ic_launcher_fg"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i31.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@drawable/ib_glow_6"/>
-            <foreground android:drawable="@drawable/if_wave"/>
-            <monochrome android:drawable="@drawable/if_wave"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i32.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_bg_6"/>
-            <foreground android:drawable="@drawable/if_vinyl"/>
-            <monochrome android:drawable="@drawable/if_vinyl"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i33.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_night"/>
-            <foreground android:drawable="@drawable/if_play_6"/>
-            <monochrome android:drawable="@drawable/if_play_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/mipmap-anydpi-v26/ic_i34.xml <<'ENDFILE'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-            <background android:drawable="@color/ic_paper"/>
-            <foreground android:drawable="@drawable/if_phones_6"/>
-            <monochrome android:drawable="@drawable/if_phones_w"/>
-          </adaptive-icon>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_hip_hop.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFD166" android:strokeWidth="2.2" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M18.05,32.37A34,34 0 0,1 81.95,32.37"/>
-            <path android:strokeColor="#FFD166" android:strokeWidth="1.6" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M11.94,26.25A42,42 0 0,1 88.06,26.25"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M50,26h0a15,15 0 0,1 15,15v4a15,15 0 0,1 -15,15h0a15,15 0 0,1 -15,-15v-4a15,15 0 0,1 15,-15z"/>
-            <path android:strokeColor="#6A11CB" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M35,40L65,40"/>
-            <path android:strokeColor="#6A11CB" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M35,48L65,48"/>
-            <path android:strokeColor="#6A11CB" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,26L50,60"/>
-            <path android:fillColor="#FFD166"  android:pathData="M46,60h8a3,3 0 0,1 3,3v2a3,3 0 0,1 -3,3h-8a3,3 0 0,1 -3,-3v-2a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M49,66h2a3,3 0 0,1 3,3v12a3,3 0 0,1 -3,3h-2a3,3 0 0,1 -3,-3v-12a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFD166"  android:pathData="M37,84h26a2,2 0 0,1 2,2v0a2,2 0 0,1 -2,2h-26a2,2 0 0,1 -2,-2v0a2,2 0 0,1 2,-2z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_hip_hop.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF1A1033" android:endColor="#FF6A11CB"/></shape></item>
-            <item android:drawable="@drawable/cvv_hip_hop"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_indie_and_alternative.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#2B2B3A"  android:pathData="M25,30h50a7,7 0 0,1 7,7v28a7,7 0 0,1 -7,7h-50a7,7 0 0,1 -7,-7v-28a7,7 0 0,1 7,-7z"/>
-            <path android:fillColor="#FDF3E7"  android:pathData="M28,35h44a4,4 0 0,1 4,4v10a4,4 0 0,1 -4,4h-44a4,4 0 0,1 -4,-4v-10a4,4 0 0,1 4,-4z"/>
-            <path android:fillColor="#2B2B3A"  android:pathData="M31.5,44a6.5,6.5 0 1,0 13,0a6.5,6.5 0 1,0 -13,0z"/>
-            <path android:fillColor="#2B2B3A"  android:pathData="M55.5,44a6.5,6.5 0 1,0 13,0a6.5,6.5 0 1,0 -13,0z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M35.5,44a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M59.5,44a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z"/>
-            <path android:strokeColor="#2B2B3A" android:strokeWidth="1.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M44,44L56,44"/>
-            <path android:fillColor="#FDF3E7"  android:pathData="M30,72L36,60L64,60L70,72z"/>
-            <path android:fillColor="#2B2B3A"  android:pathData="M38,66a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#2B2B3A"  android:pathData="M58,66a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M80,17L81.96,22.04L87,24L81.96,25.96L80,31L78.04,25.96L73,24L78.04,22.04z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M20,75L21.4,78.6L25,80L21.4,81.4L20,85L18.6,81.4L15,80L18.6,78.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_indie_and_alternative.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FFFF9A8B" android:endColor="#FF2AB5A5"/></shape></item>
-            <item android:drawable="@drawable/cvv_indie_and_alternative"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_pop.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF"  android:pathData="M50,16L59,41L84,50L59,59L50,84L41,59L16,50L41,41z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M22,14L24.8,21.2L32,24L24.8,26.8L22,34L19.2,26.8L12,24L19.2,21.2z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"  android:pathData="M80,20L82.24,25.76L88,28L82.24,30.24L80,36L77.76,30.24L72,28L77.76,25.76z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M78,65L81.08,72.92L89,76L81.08,79.08L78,87L74.92,79.08L67,76L74.92,72.92z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M17,74a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M85.5,52a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M33.5,10a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_pop.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF5E9C" android:endColor="#FFFFB347"/></shape></item>
-            <item android:drawable="@drawable/cvv_pop"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_r_b_and_soul.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFD9A0" android:strokeWidth="2" android:strokeAlpha="0.3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,83C29,68 14,56 14,38C14,20 44,14 50,33.2C56,14 86,20 86,38C86,56 71,68 50,83z"/>
-            <path android:strokeColor="#FFD9A0" android:strokeWidth="2" android:strokeAlpha="0.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,77.5C32.5,65 20,55 20,40C20,25 45,20 50,36C55,20 80,25 80,40C80,55 67.5,65 50,77.5z"/>
-            <path android:fillColor="#FFE2B8"  android:pathData="M50,70.9C36.7,61.4 27.2,53.8 27.2,42.4C27.2,31 46.2,27.2 50,39.36C53.8,27.2 72.8,31 72.8,42.4C72.8,53.8 63.3,61.4 50,70.9z"/>
-            <path android:fillColor="#8E1B3A"  android:pathData="M50,63.2C41.6,57.2 35.6,52.4 35.6,45.2C35.6,38 47.6,35.6 50,43.28C52.4,35.6 64.4,38 64.4,45.2C64.4,52.4 58.4,57.2 50,63.2z"/>
-            <path android:fillColor="#FFD9A0" android:fillAlpha="0.9"  android:pathData="M80,14L81.68,18.32L86,20L81.68,21.68L80,26L78.32,21.68L74,20L78.32,18.32z"/>
-            <path android:fillColor="#FFD9A0" android:fillAlpha="0.8"  android:pathData="M18,71L19.4,74.6L23,76L19.4,77.4L18,81L16.6,77.4L13,76L16.6,74.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_r_b_and_soul.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF3D0A1E" android:endColor="#FFC06A1C"/></shape></item>
-            <item android:drawable="@drawable/cvv_r_b_and_soul"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_reggae.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#111111" android:fillAlpha="0.92"  android:pathData="M20,50a30,30 0 1,0 60,0a30,30 0 1,0 -60,0z"/>
-            <path android:strokeColor="#111111" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M84,50L94,50M81.41,63.01L90.65,66.84M74.04,74.04L81.11,81.11M63.01,81.41L66.84,90.65M50,84L50,94M36.99,81.41L33.16,90.65M25.96,74.04L18.89,81.11M18.59,63.01L9.35,66.84M16,50L6,50M18.59,36.99L9.35,33.16M25.96,25.96L18.89,18.89M36.99,18.59L33.16,9.35M50,16L50,6M63.01,18.59L66.84,9.35M74.04,25.96L81.11,18.89M81.41,36.99L90.65,33.16"/>
-            <path android:fillColor="#FFF200"  android:pathData="M28,50a22,22 0 1,0 44,0a22,22 0 1,0 -44,0z"/>
-            <path android:fillColor="#1E9600"  android:pathData="M35,50a15,15 0 1,0 30,0a15,15 0 1,0 -30,0z"/>
-            <path android:fillColor="#FF0000"  android:pathData="M42,50a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_reggae.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="270" android:startColor="#FF1E9600" android:centerColor="#FFFFF200" android:endColor="#FFFF0000"/></shape></item>
-            <item android:drawable="@drawable/cvv_reggae"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_rock.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeAlpha="0.18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M92,50A42,42 0 1,1 92,49.93"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M58,10L30,54L47,54L40,90L72,40L54,40L66,10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_rock.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0D0D0D" android:endColor="#FFB3001B"/></shape></item>
-            <item android:drawable="@drawable/cvv_rock"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_afrobeats_and_african.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#2B1408" android:fillAlpha="0.85"  android:pathData="M0,0L10,14L20,0L30,14L40,0L50,14L60,0L70,14L80,0L90,14L100,0L100,0L0,0z"/>
-            <path android:fillColor="#2B1408" android:fillAlpha="0.85"  android:pathData="M0,100L10,86L20,100L30,86L40,100L50,86L60,100L70,86L80,100L90,86L100,100z"/>
-            <path android:fillColor="#FFE3B3"  android:pathData="M30,30L70,30L62,56L58,78L66,86L34,86L42,78L38,56z"/>
-            <path android:fillColor="#FFF3DB"  android:pathData="M30,30a20,5 0 1,0 40,0a20,5 0 1,0 -40,0z"/>
-            <path android:strokeColor="#8A3A12" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M37,40L63,40"/>
-            <path android:strokeColor="#8A3A12" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M40,50L60,50"/>
-            <path android:strokeColor="#8A3A12" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M42,60L58,60"/>
-            <path android:fillColor="#8A3A12"  android:pathData="M36,86L64,86L66,80L34,80z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_afrobeats_and_african.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFF7971E" android:endColor="#FFB3261E"/></shape></item>
-            <item android:drawable="@drawable/cvv_afrobeats_and_african"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_electronic_and_dance.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#00F5FF"  android:pathData="M16.5,50h0a4.5,4.5 0 0,1 4.5,4.5v23a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-23a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:fillColor="#FF4DE0"  android:pathData="M29.5,34h0a4.5,4.5 0 0,1 4.5,4.5v39a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-39a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:fillColor="#00F5FF"  android:pathData="M42.5,20h0a4.5,4.5 0 0,1 4.5,4.5v53a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-53a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:fillColor="#FF4DE0"  android:pathData="M55.5,40h0a4.5,4.5 0 0,1 4.5,4.5v33a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-33a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:fillColor="#00F5FF"  android:pathData="M68.5,26h0a4.5,4.5 0 0,1 4.5,4.5v47a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-47a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:fillColor="#FF4DE0"  android:pathData="M81.5,44h0a4.5,4.5 0 0,1 4.5,4.5v29a4.5,4.5 0 0,1 -4.5,4.5h-0a4.5,4.5 0 0,1 -4.5,-4.5v-29a4.5,4.5 0 0,1 4.5,-4.5z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeAlpha="0.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,88L92,88"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_electronic_and_dance.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0B0B2B" android:endColor="#FF7F00FF"/></shape></item>
-            <item android:drawable="@drawable/cvv_electronic_and_dance"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_gospel_and_worship.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.3"  android:pathData="M50,40L-27.09,18.62L-22.8,6.82zM50,40L-17.09,-3.57L-9.45,-13.53zM50,40L-0.89,-21.73L9.4,-28.93zM50,40L20.03,-34.17L32,-37.95zM50,40L43.72,-39.75L56.28,-39.75zM50,40L68,-37.95L79.97,-34.17zM50,40L90.6,-28.93L100.89,-21.73zM50,40L109.45,-13.53L117.09,-3.57zM50,40L122.8,6.82L127.09,18.62z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M47,24h6a3,3 0 0,1 3,3v46a3,3 0 0,1 -3,3h-6a3,3 0 0,1 -3,-3v-46a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M33,38h34a3,3 0 0,1 3,3v6a3,3 0 0,1 -3,3h-34a3,3 0 0,1 -3,-3v-6a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.2"  android:pathData="M28,44a22,22 0 1,0 44,0a22,22 0 1,0 -44,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M20,14L21.68,18.32L26,20L21.68,21.68L20,26L18.32,21.68L14,20L18.32,18.32z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M82,19L83.4,22.6L87,24L83.4,25.4L82,29L80.6,25.4L77,24L80.6,22.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_gospel_and_worship.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="270" android:startColor="#FF3F7FD4" android:endColor="#FFF6D365"/></shape></item>
-            <item android:drawable="@drawable/cvv_gospel_and_worship"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_jazz_and_blues.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#F5C16C" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M60,16L60,60Q60,80 44,78"/>
-            <path android:fillColor="#F5C16C"  android:pathData="M29,76a11,11 0 1,0 22,0a11,11 0 1,0 -22,0z"/>
-            <path android:fillColor="#0F2027"  android:pathData="M34,76a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z"/>
-            <path android:fillColor="#0F2027"  android:pathData="M57.4,32a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0z"/>
-            <path android:fillColor="#0F2027"  android:pathData="M57.4,44a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0z"/>
-            <path android:fillColor="#0F2027"  android:pathData="M57.4,56a2.6,2.6 0 1,0 5.2,0a2.6,2.6 0 1,0 -5.2,0z"/>
-            <path android:strokeColor="#F5C16C" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M60,16L70,12"/>
-            <path android:fillColor="#F5C16C" android:fillAlpha="0.8"  android:pathData="M24,22L25.68,26.32L30,28L25.68,29.68L24,34L22.32,29.68L18,28L22.32,26.32z"/>
-            <path android:fillColor="#7FD1C7" android:fillAlpha="0.8"  android:pathData="M79,40a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#7FD1C7" android:fillAlpha="0.7"  android:pathData="M80,67L81.4,70.6L85,72L81.4,73.4L80,77L78.6,73.4L75,72L78.6,70.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_jazz_and_blues.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FF0F2027" android:endColor="#FF2C5364"/></shape></item>
-            <item android:drawable="@drawable/cvv_jazz_and_blues"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_country_and_folk.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"  android:pathData="M59,28a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z"/>
-            <path android:fillColor="#8A4B2A" android:fillAlpha="0.55"  android:pathData="M-5,70Q25,48 55,66T105,58V105H-5z"/>
-            <path android:fillColor="#5C2E16" android:fillAlpha="0.8"  android:pathData="M-5,82Q30,62 62,78T105,72V105H-5z"/>
-            <group android:rotation="-28" android:pivotX="36" android:pivotY="52">
-              <path android:fillColor="#3B1F0E"  android:pathData="M23,60a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z"/>
-              <path android:fillColor="#3B1F0E"  android:pathData="M26,43a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z"/>
-              <path android:fillColor="#F6D365"  android:pathData="M31.5,50a4.5,4.5 0 1,0 9,0a4.5,4.5 0 1,0 -9,0z"/>
-              <path android:fillColor="#3B1F0E"  android:pathData="M33.5,14h5v30h-5z"/>
-              <path android:fillColor="#3B1F0E"  android:pathData="M33,8h6a2,2 0 0,1 2,2v4a2,2 0 0,1 -2,2h-6a2,2 0 0,1 -2,-2v-4a2,2 0 0,1 2,-2z"/>
-            </group>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_country_and_folk.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FFF6D365" android:endColor="#FFFDA085"/></shape></item>
-            <item android:drawable="@drawable/cvv_country_and_folk"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_classical.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#F4EEDC"  android:pathData="M15,34h70a3,3 0 0,1 3,3v38a3,3 0 0,1 -3,3h-70a3,3 0 0,1 -3,-3v-38a3,3 0 0,1 3,-3z"/>
-            <path android:strokeColor="#3A2E52" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M24.7,34L24.7,78"/>
-            <path android:strokeColor="#3A2E52" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M37.4,34L37.4,78"/>
-            <path android:strokeColor="#3A2E52" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,34L50,78"/>
-            <path android:strokeColor="#3A2E52" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M62.6,34L62.6,78"/>
-            <path android:strokeColor="#3A2E52" android:strokeWidth="1" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M75.3,34L75.3,78"/>
-            <path android:fillColor="#15101F"  android:pathData="M22.5,34h4.4a1.5,1.5 0 0,1 1.5,1.5v23a1.5,1.5 0 0,1 -1.5,1.5h-4.4a1.5,1.5 0 0,1 -1.5,-1.5v-23a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#15101F"  android:pathData="M35.2,34h4.4a1.5,1.5 0 0,1 1.5,1.5v23a1.5,1.5 0 0,1 -1.5,1.5h-4.4a1.5,1.5 0 0,1 -1.5,-1.5v-23a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#15101F"  android:pathData="M60.4,34h4.4a1.5,1.5 0 0,1 1.5,1.5v23a1.5,1.5 0 0,1 -1.5,1.5h-4.4a1.5,1.5 0 0,1 -1.5,-1.5v-23a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#15101F"  android:pathData="M73.1,34h4.4a1.5,1.5 0 0,1 1.5,1.5v23a1.5,1.5 0 0,1 -1.5,1.5h-4.4a1.5,1.5 0 0,1 -1.5,-1.5v-23a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#D4AF37"  android:pathData="M14,24h72a2,2 0 0,1 2,2v2a2,2 0 0,1 -2,2h-72a2,2 0 0,1 -2,-2v-2a2,2 0 0,1 2,-2z"/>
-            <path android:fillColor="#D4AF37" android:fillAlpha="0.9"  android:pathData="M80,9L81.4,12.6L85,14L81.4,15.4L80,19L78.6,15.4L75,14L78.6,12.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_classical.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0F0C29" android:endColor="#FF4B3B6B"/></shape></item>
-            <item android:drawable="@drawable/cvv_classical"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_latin.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFD54F" android:fillAlpha="0.25"  android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z"/>
-            <group android:rotation="-28" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3C4"  android:pathData="M19,34a11,16 0 1,0 22,0a11,16 0 1,0 -22,0z"/>
-              <path android:strokeColor="#FFF3C4" android:strokeWidth="0" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,34L30,34"/>
-              <path android:fillColor="#7A2E0E"  android:pathData="M30,48h0a2,2 0 0,1 2,2v20a2,2 0 0,1 -2,2h0a2,2 0 0,1 -2,-2v-20a2,2 0 0,1 2,-2z"/>
-              <path android:fillColor="#7A2E0E"  android:pathData="M26,74a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
-              <path android:strokeColor="#E64A19" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M22,28L38,28"/>
-              <path android:strokeColor="#E64A19" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M21,36L39,36"/>
-            </group>
-            <group android:rotation="28" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFD0A0"  android:pathData="M59,34a11,16 0 1,0 22,0a11,16 0 1,0 -22,0z"/>
-              <path android:fillColor="#7A2E0E"  android:pathData="M70,48h0a2,2 0 0,1 2,2v20a2,2 0 0,1 -2,2h0a2,2 0 0,1 -2,-2v-20a2,2 0 0,1 2,-2z"/>
-              <path android:fillColor="#7A2E0E"  android:pathData="M66,74a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
-              <path android:strokeColor="#C62828" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M62,28L78,28"/>
-              <path android:strokeColor="#C62828" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M61,36L79,36"/>
-            </group>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M11,18a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M83.5,16a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M47,92a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_latin.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF512F" android:endColor="#FFF09819"/></shape></item>
-            <item android:drawable="@drawable/cvv_latin"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_soundtrack_and_instrumental.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#0A0F1C"  android:pathData="M19,26h62a5,5 0 0,1 5,5v38a5,5 0 0,1 -5,5h-62a5,5 0 0,1 -5,-5v-38a5,5 0 0,1 5,-5z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M19,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M30,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M41,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M52,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M63,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M74,29h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M19,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M30,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M41,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M52,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M63,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M74,66h4a1,1 0 0,1 1,1v3a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-3a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#3B6FA8"  android:pathData="M22,38h56a2,2 0 0,1 2,2v20a2,2 0 0,1 -2,2h-56a2,2 0 0,1 -2,-2v-20a2,2 0 0,1 2,-2z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M43,42L43,58L60,50z"/>
-            <path android:fillColor="#FFD166" android:fillAlpha="0.9"  android:pathData="M86,10L87.68,14.32L92,16L87.68,17.68L86,22L84.32,17.68L80,16L84.32,14.32z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_soundtrack_and_instrumental.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF141E30" android:endColor="#FF243B55"/></shape></item>
-            <item android:drawable="@drawable/cvv_soundtrack_and_instrumental"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_other.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF"  android:pathData="M26,70a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M44,24h5v46h-5z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M49,24Q70,28 70,44Q60,36 49,36z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M78,60L79.68,64.32L84,66L79.68,67.68L78,72L76.32,67.68L72,66L76.32,64.32z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_other.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF485563" android:endColor="#FF29323C"/></shape></item>
-            <item android:drawable="@drawable/cvv_other"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_chill.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"  android:pathData="M58,28a12,12 0 1,0 24,0a12,12 0 1,0 -24,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.3"  android:pathData="M-10,56q7,-5 14,0q7,5 14,0q7,-5 14,0q7,5 14,0q7,-5 14,0q7,5 14,0q7,-5 14,0q7,5 14,0q7,-5 14,0V105H-10z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.35"  android:pathData="M-16,68q6,-5 12,0q6,5 12,0q6,-5 12,0q6,5 12,0q6,-5 12,0q6,5 12,0q6,-5 12,0q6,5 12,0q6,-5 12,0q6,5 12,0q6,-5 12,0V105H-16z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.45"  android:pathData="M-4,80q5,-5 10,0q5,5 10,0q5,-5 10,0q5,5 10,0q5,-5 10,0q5,5 10,0q5,-5 10,0q5,5 10,0q5,-5 10,0q5,5 10,0q5,-5 10,0q5,5 10,0V105H-4z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_chill.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FF43CEA2" android:endColor="#FF185A9D"/></shape></item>
-            <item android:drawable="@drawable/cvv_chill"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_energize.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeAlpha="0.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M86,50L96,50M83.26,63.78L92.5,67.6M75.46,75.46L82.53,82.53M63.78,83.26L67.6,92.5M50,86L50,96M36.22,83.26L32.4,92.5M24.54,75.46L17.47,82.53M16.74,63.78L7.5,67.6M14,50L4,50M16.74,36.22L7.5,32.4M24.54,24.54L17.47,17.47M36.22,16.74L32.4,7.5M50,14L50,4M63.78,16.74L67.6,7.5M75.46,24.54L82.53,17.47M83.26,36.22L92.5,32.4"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M58,10L28,54L46,54L38,90L72,42L54,42L66,10z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_energize.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFF7B733" android:endColor="#FFFC4A1A"/></shape></item>
-            <item android:drawable="@drawable/cvv_energize"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_happy.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeAlpha="0.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M86,50L96,50M82.43,65.62L91.44,69.96M72.45,78.15L78.68,85.96M58.01,85.1L60.24,94.85M41.99,85.1L39.76,94.85M27.55,78.15L21.32,85.96M17.57,65.62L8.56,69.96M14,50L4,50M17.57,34.38L8.56,30.04M27.55,21.85L21.32,14.04M41.99,14.9L39.76,5.15M58.01,14.9L60.24,5.15M72.45,21.85L78.68,14.04M82.43,34.38L91.44,30.04"/>
-            <path android:fillColor="#FFF6B8"  android:pathData="M22,50a28,28 0 1,0 56,0a28,28 0 1,0 -56,0z"/>
-            <path android:fillColor="#5A3A00"  android:pathData="M37.4,43a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:fillColor="#5A3A00"  android:pathData="M55.4,43a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:strokeColor="#5A3A00" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M63.59,56.34A15,15 0 0,1 36.41,56.34"/>
-            <path android:fillColor="#FF9A6B" android:fillAlpha="0.6"  android:pathData="M29.5,54a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0z"/>
-            <path android:fillColor="#FF9A6B" android:fillAlpha="0.6"  android:pathData="M63.5,54a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_happy.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFFE259" android:endColor="#FFFFA751"/></shape></item>
-            <item android:drawable="@drawable/cvv_happy"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_party.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:strokeAlpha="0.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,0L50,22"/>
-            <path android:fillColor="#E8E8F4"  android:pathData="M28,44a22,22 0 1,0 44,0a22,22 0 1,0 -44,0z"/>
-            <path android:strokeColor="#8E2DE2" android:strokeWidth="0.6" android:strokeAlpha="0" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M72,44A22,22 0 1,1 72,43.96"/>
-            <path android:strokeColor="#8E2DE2" android:strokeWidth="1.2" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,38H70M29,48H71M36,28H64M36,60H64"/>
-            <path android:strokeColor="#8E2DE2" android:strokeWidth="1.2" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,22V66M40,24Q36,44 40,64M60,24Q64,44 60,64"/>
-            <path android:fillColor="#FFE259"  android:pathData="M13,60h4a1,1 0 0,1 1,1v1a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-1a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#00F5FF"  android:pathData="M79,72h4a1,1 0 0,1 1,1v1a1,1 0 0,1 -1,1h-4a1,1 0 0,1 -1,-1v-1a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFE259"  android:pathData="M21,82h3a1,1 0 0,1 1,1v1a1,1 0 0,1 -1,1h-3a1,1 0 0,1 -1,-1v-1a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFE259"  android:pathData="M85,34h3a1,1 0 0,1 1,1v1a1,1 0 0,1 -1,1h-3a1,1 0 0,1 -1,-1v-1a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#00F5FF"  android:pathData="M13,36a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFE259"  android:pathData="M81,56a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M22,9L23.4,12.6L27,14L23.4,15.4L22,19L20.6,15.4L17,14L20.6,12.6z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M80,80L81.68,84.32L86,86L81.68,87.68L80,92L78.32,87.68L74,86L78.32,84.32z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_party.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF8E2DE2" android:endColor="#FFFF0080"/></shape></item>
-            <item android:drawable="@drawable/cvv_party"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_workout.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF"  android:pathData="M16.5,42h2a2.5,2.5 0 0,1 2.5,2.5v11a2.5,2.5 0 0,1 -2.5,2.5h-2a2.5,2.5 0 0,1 -2.5,-2.5v-11a2.5,2.5 0 0,1 2.5,-2.5z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M24,34h3a3,3 0 0,1 3,3v26a3,3 0 0,1 -3,3h-3a3,3 0 0,1 -3,-3v-26a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#DDDDDD"  android:pathData="M32,47h36a2,2 0 0,1 2,2v2a2,2 0 0,1 -2,2h-36a2,2 0 0,1 -2,-2v-2a2,2 0 0,1 2,-2z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M73,34h3a3,3 0 0,1 3,3v26a3,3 0 0,1 -3,3h-3a3,3 0 0,1 -3,-3v-26a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M81.5,42h2a2.5,2.5 0 0,1 2.5,2.5v11a2.5,2.5 0 0,1 -2.5,2.5h-2a2.5,2.5 0 0,1 -2.5,-2.5v-11a2.5,2.5 0 0,1 2.5,-2.5z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,24L28,24"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M72,76L92,76"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_workout.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF1D1D1D" android:endColor="#FFE52D27"/></shape></item>
-            <item android:drawable="@drawable/cvv_workout"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_focus.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M88,50A38,38 0 1,1 88,49.93"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M77,50A27,27 0 1,1 77,49.95"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="3.4" android:strokeAlpha="0.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M66,50A16,16 0 1,1 66,49.97"/>
-            <path android:fillColor="#FFD166"  android:pathData="M44,50a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,6L50,20"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,80L50,94"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6,50L20,50"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M80,50L94,50"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_focus.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF1E3C72" android:endColor="#FF2A5298"/></shape></item>
-            <item android:drawable="@drawable/cvv_focus"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_romance.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF"  android:pathData="M50,78.6C31.8,65.6 18.8,55.2 18.8,39.6C18.8,24 44.8,18.8 50,35.44C55.2,18.8 81.2,24 81.2,39.6C81.2,55.2 68.2,65.6 50,78.6z"/>
-            <path android:fillColor="#FF6B88" android:fillAlpha="0.55"  android:pathData="M50,69.8C37.4,60.8 28.4,53.6 28.4,42.8C28.4,32 46.4,28.4 50,39.92C53.6,28.4 71.6,32 71.6,42.8C71.6,53.6 62.6,60.8 50,69.8z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M22,32.8C16.4,28.8 12.4,25.6 12.4,20.8C12.4,16 20.4,14.4 22,19.52C23.6,14.4 31.6,16 31.6,20.8C31.6,25.6 27.6,28.8 22,32.8z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M80,85.9C73.7,81.4 69.2,77.8 69.2,72.4C69.2,67 78.2,65.2 80,70.96C81.8,65.2 90.8,67 90.8,72.4C90.8,77.8 86.3,81.4 80,85.9z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.55"  android:pathData="M82,26.95C78.85,24.7 76.6,22.9 76.6,20.2C76.6,17.5 81.1,16.6 82,19.48C82.9,16.6 87.4,17.5 87.4,20.2C87.4,22.9 85.15,24.7 82,26.95z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M18,71L19.4,74.6L23,76L19.4,77.4L18,81L16.6,77.4L13,76L16.6,74.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_romance.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF416C" android:endColor="#FFFF4B2B"/></shape></item>
-            <item android:drawable="@drawable/cvv_romance"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_sad.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#DDE3EC"  android:pathData="M25,38a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z"/>
-            <path android:fillColor="#DDE3EC"  android:pathData="M37,32a17,17 0 1,0 34,0a17,17 0 1,0 -34,0z"/>
-            <path android:fillColor="#DDE3EC"  android:pathData="M56,40a12,12 0 1,0 24,0a12,12 0 1,0 -24,0z"/>
-            <path android:fillColor="#DDE3EC"  android:pathData="M31.5,38h41a6.5,6.5 0 0,1 6.5,6.5v0a6.5,6.5 0 0,1 -6.5,6.5h-41a6.5,6.5 0 0,1 -6.5,-6.5v-0a6.5,6.5 0 0,1 6.5,-6.5z"/>
-            <path android:strokeColor="#7FB4E8" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,62L30,74M48,62L44,74M62,62L58,74M76,62L72,74"/>
-            <path android:fillColor="#7FB4E8"  android:pathData="M28,80a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#7FB4E8"  android:pathData="M42,82a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#7FB4E8"  android:pathData="M56,80a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#7FB4E8"  android:pathData="M70,82a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_sad.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FF485563" android:endColor="#FF29323C"/></shape></item>
-            <item android:drawable="@drawable/cvv_sad"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_sleep.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFE9A8"  android:pathData="M44.05,24.07A28,28 0 1,0 71.79,62.9A24,24 0 0,1 44.05,24.07z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M78,15L79.96,20.04L85,22L79.96,23.96L78,29L76.04,23.96L71,22L76.04,20.04z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M24,17L25.4,20.6L29,22L25.4,23.4L24,27L22.6,23.4L19,22L22.6,20.6z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M82,65L83.4,68.6L87,70L83.4,71.4L82,75L80.6,71.4L77,70L80.6,68.6z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M14,60a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M64,84a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:strokeColor="#FFE9A8" android:strokeWidth="2.2" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M70,60h10l-10,10h10"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_sleep.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FF141E30" android:endColor="#FF5B3A8E"/></shape></item>
-            <item android:drawable="@drawable/cvv_sleep"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_spiritual.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.22"  android:pathData="M50,60L-17.29,40.71L-13.95,31.53zM50,60L-8.37,21.36L-2.43,13.62zM50,60L5.95,5.6L13.95,-0zM50,60L24.34,-5.13L33.66,-8.07zM50,60L45.12,-9.83L54.88,-9.83zM50,60L66.34,-8.07L75.66,-5.13zM50,60L86.05,-0L94.05,5.6zM50,60L102.43,13.62L108.37,21.36zM50,60L113.95,31.53L117.29,40.71z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.18"  android:pathData="M16,52a34,34 0 1,0 68,0a34,34 0 1,0 -68,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.22"  android:pathData="M26,52a24,24 0 1,0 48,0a24,24 0 1,0 -48,0z"/>
-            <path android:fillColor="#FFF3DB"  android:pathData="M44,56h12a3,3 0 0,1 3,3v28a3,3 0 0,1 -3,3h-12a3,3 0 0,1 -3,-3v-28a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFEFA0"  android:pathData="M50,16Q62,34 50,52Q38,34 50,16z"/>
-            <path android:fillColor="#FF9A3C"  android:pathData="M50,28Q56,38 50,50Q44,38 50,28z"/>
-            <path android:strokeColor="#6B3E10" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,52L50,56"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_spiritual.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FFFFB75E" android:endColor="#FFED8F03"/></shape></item>
-            <item android:drawable="@drawable/cvv_spiritual"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_intense.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FF5A1F"  android:pathData="M50,8Q70,30 66,46Q80,40 78,60Q80,88 50,92Q20,88 22,60Q22,44 36,40Q32,52 40,56Q34,32 50,8z"/>
-            <path android:fillColor="#FFC83D"  android:pathData="M50,38Q62,54 58,66Q64,62 62,74Q62,86 50,86Q38,86 38,74Q38,62 44,58Q44,66 48,66Q42,52 50,38z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_intense.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0A0A0A" android:endColor="#FF9A0B00"/></shape></item>
-            <item android:drawable="@drawable/cvv_intense"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_recap_most_played.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#DDE3EC"  android:pathData="M21,58h14a3,3 0 0,1 3,3v24a3,3 0 0,1 -3,3h-14a3,3 0 0,1 -3,-3v-24a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFD166"  android:pathData="M43,40h14a3,3 0 0,1 3,3v42a3,3 0 0,1 -3,3h-14a3,3 0 0,1 -3,-3v-42a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#E39A5B"  android:pathData="M65,66h14a3,3 0 0,1 3,3v16a3,3 0 0,1 -3,3h-14a3,3 0 0,1 -3,-3v-16a3,3 0 0,1 3,-3z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M10,90L90,90"/>
-            <path android:fillColor="#7A4B00"  android:pathData="M46,50L46,70L56,60z"/>
-            <path android:fillColor="#FFD166"  android:pathData="M50,13L53.2,20.8L61,24L53.2,27.2L50,35L46.8,27.2L39,24L46.8,20.8z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M24,29L25.4,32.6L29,34L25.4,35.4L24,39L22.6,35.4L19,34L22.6,32.6z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M78,35L79.4,38.6L83,40L79.4,41.4L78,45L76.6,41.4L73,40L76.6,38.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_recap_most_played.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF1F1147" android:endColor="#FF5B2A9E"/></shape></item>
-            <item android:drawable="@drawable/cvv_recap_most_played"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_recap_most_played_artists.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.16"  android:pathData="M50,-6L92.26,84.63L7.74,84.63z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.6"  android:pathData="M18,46a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.6"  android:pathData="M12,80Q12,58 27,58Q42,58 42,80z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.6"  android:pathData="M64,46a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.6"  android:pathData="M58,80Q58,58 73,58Q88,58 88,80z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M38,38a12,12 0 1,0 24,0a12,12 0 1,0 -24,0z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M28,88Q28,54 50,54Q72,54 72,88z"/>
-            <path android:fillColor="#FFD166"  android:pathData="M50,5L51.96,10.04L57,12L51.96,13.96L50,19L48.04,13.96L43,12L48.04,10.04z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M14,20L15.12,22.88L18,24L15.12,25.12L14,28L12.88,25.12L10,24L12.88,22.88z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M88,18L89.12,20.88L92,22L89.12,23.12L88,26L86.88,23.12L84,22L86.88,20.88z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_recap_most_played_artists.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF512F" android:endColor="#FFDD2476"/></shape></item>
-            <item android:drawable="@drawable/cvv_recap_most_played_artists"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_recap_total_time.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M84,52A34,34 0 1,1 84,51.94"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,18A34,34 0 1,1 20.56,69"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M76,52L80,52M72.52,65L75.98,67M63,74.52L65,77.98M50,78L50,82M37,74.52L35,77.98M27.48,65L24.02,67M24,52L20,52M27.48,39L24.02,37M37,29.48L35,26.02M50,26L50,22M63,29.48L65,26.02M72.52,39L75.98,37"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,52L50,34"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,52L64,60"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M46,52a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
-            <path android:fillColor="#0F766E"  android:pathData="M48.5,52a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M82,10L83.68,14.32L88,16L83.68,17.68L82,22L80.32,17.68L76,16L80.32,14.32z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M16,79L17.4,82.6L21,84L17.4,85.4L16,89L14.6,85.4L11,84L14.6,82.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_recap_total_time.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0F766E" android:endColor="#FF2DD4BF"/></shape></item>
-            <item android:drawable="@drawable/cvv_recap_total_time"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/values/colors.xml <<'ENDFILE'
-          <resources><color name="icon_bg">#6C4CF1</color><color name="ic_bg_0">#6C4CF1</color><color name="ic_bg_1">#2F80ED</color><color name="ic_bg_2">#27AE60</color><color name="ic_bg_3">#F2994A</color><color name="ic_bg_4">#EB5757</color><color name="ic_bg_5">#FF5CA8</color><color name="ic_bg_6">#000000</color><color name="ic_night">#101018</color><color name="ic_paper">#F6F3EC</color></resources>
-          ENDFILE
+          # pictures, icons and colours, packed small (base64 of an xz tar) to keep this file under GitHub's size limit
+          base64 -d > res.txz <<'ENDFILE'
+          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
+          ENDFILE
+          tar -xJf res.txz && rm res.txz
           cat > build.gradle <<'ENDFILE'
           plugins { id "com.android.application" version "8.7.3" apply false }
           ENDFILE
@@ -7570,501 +6681,6 @@ jobs:
           dependencyResolutionManagement { repositories { google(); mavenCentral() } }
           rootProject.name = "SkipPlayer"
           include ":app"
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_african.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFF7971E" android:endColor="#FFB3261E"/></shape></item>
-            <item android:drawable="@drawable/cvv_afrobeats_and_african"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_arabic.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0F3443" android:endColor="#FFC79A3B"/></shape></item>
-            <item android:drawable="@drawable/cvv_arabic"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_blues.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0B1D51" android:endColor="#FF2F80ED"/></shape></item>
-            <item android:drawable="@drawable/cvv_blues"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_bollywood_indian.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF6F00" android:endColor="#FFC2185B"/></shape></item>
-            <item android:drawable="@drawable/cvv_bollywood_indian"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_christian_gospel.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="270" android:startColor="#FF3F7FD4" android:endColor="#FFF6D365"/></shape></item>
-            <item android:drawable="@drawable/cvv_gospel_and_worship"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_commute.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF2193B0" android:endColor="#FF6DD5ED"/></shape></item>
-            <item android:drawable="@drawable/cvv_commute"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_country_and_americana.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FFF6D365" android:endColor="#FFFDA085"/></shape></item>
-            <item android:drawable="@drawable/cvv_country_and_folk"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_dance_and_electronic.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0B0B2B" android:endColor="#FF7F00FF"/></shape></item>
-            <item android:drawable="@drawable/cvv_electronic_and_dance"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_decades.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFF12711" android:endColor="#FFF5AF19"/></shape></item>
-            <item android:drawable="@drawable/cvv_decades"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_family.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF43C6AC" android:endColor="#FFF8FFAE"/></shape></item>
-            <item android:drawable="@drawable/cvv_family"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_feel_good.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFFE259" android:endColor="#FFFFA751"/></shape></item>
-            <item android:drawable="@drawable/cvv_happy"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_folk_and_acoustic.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF134E5E" android:endColor="#FF71B280"/></shape></item>
-            <item android:drawable="@drawable/cvv_folk_and_acoustic"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_gaming.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0F0C29" android:endColor="#FF302B63"/></shape></item>
-            <item android:drawable="@drawable/cvv_gaming"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_halloween.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF1A0033" android:endColor="#FFFF6B00"/></shape></item>
-            <item android:drawable="@drawable/cvv_halloween"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_hanukkah.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0B2A6F" android:endColor="#FF4F86F7"/></shape></item>
-            <item android:drawable="@drawable/cvv_hanukkah"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_j_pop.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FFFF9A9E" android:endColor="#FFFAD0C4"/></shape></item>
-            <item android:drawable="@drawable/cvv_j_pop"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_jazz.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="180" android:startColor="#FF0F2027" android:endColor="#FF2C5364"/></shape></item>
-            <item android:drawable="@drawable/cvv_jazz_and_blues"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_k_pop.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF8E2DE2" android:endColor="#FFFF6FD8"/></shape></item>
-            <item android:drawable="@drawable/cvv_k_pop"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_mandopop_cantopop.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF2B0A0A" android:endColor="#FFB31217"/></shape></item>
-            <item android:drawable="@drawable/cvv_mandopop_cantopop"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_metal.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF0A0A0A" android:endColor="#FF5A0000"/></shape></item>
-            <item android:drawable="@drawable/cvv_metal"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_reggae_and_caribbean.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="270" android:startColor="#FF1E9600" android:centerColor="#FFFFF200" android:endColor="#FFFF0000"/></shape></item>
-            <item android:drawable="@drawable/cvv_reggae"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cv_soundtracks_and_musicals.xml <<'ENDFILE'
-          <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-            <item><shape android:shape="rectangle"><gradient android:angle="135" android:startColor="#FF141E30" android:endColor="#FF243B55"/></shape></item>
-            <item android:drawable="@drawable/cvv_soundtrack_and_instrumental"/>
-          </layer-list>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_arabic.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFE7B8" android:fillAlpha="0.35"  android:pathData="M80,11L82.49,13.99L86.36,13.64L86.01,17.51L89,20L86.01,22.49L86.36,26.36L82.49,26.01L80,29L77.51,26.01L73.64,26.36L73.99,22.49L71,20L73.99,17.51L73.64,13.64L77.51,13.99z"/>
-            <path android:fillColor="#FFE7B8" android:fillAlpha="0.3"  android:pathData="M18,77L19.91,79.38L22.95,79.05L22.62,82.09L25,84L22.62,85.91L22.95,88.95L19.91,88.62L18,91L16.09,88.62L13.05,88.95L13.38,85.91L11,84L13.38,82.09L13.05,79.05L16.09,79.38z"/>
-            <group android:rotation="-35" android:pivotX="50" android:pivotY="55">
-              <path android:fillColor="#7A3E12"  android:pathData="M50,8h0a3,3 0 0,1 3,3v30a3,3 0 0,1 -3,3h0a3,3 0 0,1 -3,-3v-30a3,3 0 0,1 3,-3z"/>
-              <path android:fillColor="#5A2A08"  android:pathData="M48,4h4a3,3 0 0,1 3,3v3a3,3 0 0,1 -3,3h-4a3,3 0 0,1 -3,-3v-3a3,3 0 0,1 3,-3z"/>
-              <path android:strokeColor="#F3D9A4" android:strokeWidth="1.2" android:strokeAlpha="0.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M47,22L53,22M47,28L53,28M47,34L53,34"/>
-              <path android:fillColor="#E8A85C"  android:pathData="M28,64a22,26 0 1,0 44,0a22,26 0 1,0 -44,0z"/>
-              <path android:fillColor="#C9853C" android:fillAlpha="0.55"  android:pathData="M28,64a22,26 0 0,0 44,0z"/>
-              <path android:fillColor="#3B1C06"  android:pathData="M43.5,56a6.5,6.5 0 1,0 13,0a6.5,6.5 0 1,0 -13,0z"/>
-              <path android:strokeColor="#FFF3D6" android:strokeWidth="1.4" android:strokeAlpha="0.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M40.5,56a9.5,9.5 0 1,0 19,0a9.5,9.5 0 1,0 -19,0z"/>
-              <path android:fillColor="#5A2A08"  android:pathData="M43,78h14a2,2 0 0,1 2,2v0a2,2 0 0,1 -2,2h-14a2,2 0 0,1 -2,-2v0a2,2 0 0,1 2,-2z"/>
-              <path android:strokeColor="#FFF3D6" android:strokeWidth="0.6" android:strokeAlpha="0.85" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M48.5,12L48.5,78M51.5,12L51.5,78"/>
-            </group>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"  android:pathData="M84,71L85.4,74.6L89,76L85.4,77.4L84,81L82.6,77.4L79,76L82.6,74.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_blues.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#9CC9FF" android:strokeWidth="2" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8,28C26,18 40,38 58,28S88,22 96,30"/>
-            <path android:strokeColor="#9CC9FF" android:strokeWidth="1.6" android:strokeAlpha="0.25" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M4,40C22,30 36,50 54,40S84,34 96,42"/>
-            <path android:fillColor="#D7DEE8"  android:pathData="M24,48h52a8,8 0 0,1 8,8v10a8,8 0 0,1 -8,8h-52a8,8 0 0,1 -8,-8v-10a8,8 0 0,1 8,-8z"/>
-            <path android:fillColor="#F4F7FB"  android:pathData="M22,48h56a6,6 0 0,1 6,6v-3a6,6 0 0,1 -6,6h-56a6,6 0 0,1 -6,-6v3a6,6 0 0,1 6,-6z"/>
-            <path android:fillColor="#AAB6C6"  android:pathData="M21,64h58a5,5 0 0,1 5,5v0a5,5 0 0,1 -5,5h-58a5,5 0 0,1 -5,-5v0a5,5 0 0,1 5,-5z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M22.2,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M30.4,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M38.6,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M46.8,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M55,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M63.2,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M71.4,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#1B2A4A"  android:pathData="M79.6,57.5h2.6a1.2,1.2 0 0,1 1.2,1.2v3.6a1.2,1.2 0 0,1 -1.2,1.2h-2.6a1.2,1.2 0 0,1 -1.2,-1.2v-3.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M70,22a4,4 0 1,0 8,0a4,4 0 1,0 -8,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M78.2,8h0a1.2,1.2 0 0,1 1.2,1.2v12.6a1.2,1.2 0 0,1 -1.2,1.2h0a1.2,1.2 0 0,1 -1.2,-1.2v-12.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#9CC9FF" android:fillAlpha="0.8"  android:pathData="M24.8,86a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0z"/>
-            <path android:fillColor="#9CC9FF" android:fillAlpha="0.8"  android:pathData="M31.6,75h0a1,1 0 0,1 1,1v9.5a1,1 0 0,1 -1,1h0a1,1 0 0,1 -1,-1v-9.5a1,1 0 0,1 1,-1z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M86,79.5L87.26,82.74L90.5,84L87.26,85.26L86,88.5L84.74,85.26L81.5,84L84.74,82.74z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_bollywood_indian.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.1"  android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z"/>
-            <group android:rotation="22.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="67.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="112.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="157.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="202.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="247.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="292.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="337.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FF8A65" android:fillAlpha="0.9"  android:pathData="M45,22a5,9 0 1,0 10,0a5,9 0 1,0 -10,0z"/>
-            </group>
-            <group android:rotation="0" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="45" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="90" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="135" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="180" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="225" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="270" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <group android:rotation="315" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFE082"  android:pathData="M43,30a7,14 0 1,0 14,0a7,14 0 1,0 -14,0z"/>
-            </group>
-            <path android:fillColor="#C2185B"  android:pathData="M35,50a15,15 0 1,0 30,0a15,15 0 1,0 -30,0z"/>
-            <path android:fillColor="#FFF3E0"  android:pathData="M40,50a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z"/>
-            <path android:fillColor="#FF6F00"  android:pathData="M45,50a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z"/>
-            <group android:rotation="22.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="67.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="112.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="157.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="202.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="247.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="292.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-            <group android:rotation="337.5" android:pivotX="50" android:pivotY="50">
-              <path android:fillColor="#FFF3E0" android:fillAlpha="0.9"  android:pathData="M48,8a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            </group>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_commute.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFF3C4"  android:pathData="M67,24a9,9 0 1,0 18,0a9,9 0 1,0 -18,0z"/>
-            <path android:fillColor="#0E4C64" android:fillAlpha="0.55"  android:pathData="M0,56L6,56L6,44L14,44L14,50L20,50L20,36L28,36L28,56L34,56L34,46L42,46L42,56L58,56L58,40L66,40L66,48L72,48L72,34L80,34L80,56L88,56L88,44L94,44L94,56L100,56L100,60L0,60z"/>
-            <path android:fillColor="#2D3640"  android:pathData="M0,100L42,58L58,58L100,100z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.25"  android:pathData="M0,100L42,58L44,58L6,100z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.25"  android:pathData="M100,100L58,58L56,58L94,100z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M49.4,62L50.6,62L51,68L49,68z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M48.8,74L51.2,74L51.8,84L48.2,84z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M47.8,90L52.2,90L53,100L47,100z"/>
-            <path android:fillColor="#FF5E62"  android:pathData="M66,76h14a4,4 0 0,1 4,4v1a4,4 0 0,1 -4,4h-14a4,4 0 0,1 -4,-4v-1a4,4 0 0,1 4,-4z"/>
-            <path android:fillColor="#FF5E62"  android:pathData="M69,70h7a3,3 0 0,1 3,3v2a3,3 0 0,1 -3,3h-7a3,3 0 0,1 -3,-3v-2a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#BDEBFA"  android:pathData="M69,71.5h7a1.5,1.5 0 0,1 1.5,1.5v2a1.5,1.5 0 0,1 -1.5,1.5h-7a1.5,1.5 0 0,1 -1.5,-1.5v-2a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#1A1A1A"  android:pathData="M64,86a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-            <path android:fillColor="#1A1A1A"  android:pathData="M76,86a3,3 0 1,0 6,0a3,3 0 1,0 -6,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_decades.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFE082" android:strokeWidth="5" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M-10,72L110,42"/>
-            <path android:strokeColor="#FF8A65" android:strokeWidth="5" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M-10,82L110,52"/>
-            <path android:strokeColor="#B71C1C" android:strokeWidth="5" android:strokeAlpha="0.55" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M-10,92L110,62"/>
-            <path android:fillColor="#151515"  android:pathData="M20,50a30,30 0 1,0 60,0a30,30 0 1,0 -60,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="0.6" android:strokeAlpha="0.18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M24,50a26,26 0 1,0 52,0a26,26 0 1,0 -52,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="0.6" android:strokeAlpha="0.18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M28,50a22,22 0 1,0 44,0a22,22 0 1,0 -44,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="0.6" android:strokeAlpha="0.18" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M32,50a18,18 0 1,0 36,0a18,18 0 1,0 -36,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.4" android:strokeAlpha="0.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M32,34A24,24 0 0,1 46,26"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M39,50a11,11 0 1,0 22,0a11,11 0 1,0 -22,0z"/>
-            <path android:fillColor="#151515"  android:pathData="M47.8,50a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M84,12L85.68,16.32L90,18L85.68,19.68L84,24L82.32,19.68L78,18L82.32,16.32z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M16,82L17.12,84.88L20,86L17.12,87.12L16,90L14.88,87.12L12,86L14.88,84.88z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_family.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.4" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,58C30,70 40,78 44,92"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.4" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M52,48C54,64 48,76 47,92"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="1.4" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M70,56C72,70 60,80 50,92"/>
-            <path android:fillColor="#FF5E62"  android:pathData="M21,40a13,16 0 1,0 26,0a13,16 0 1,0 -26,0z"/>
-            <path android:fillColor="#FF5E62"  android:pathData="M32,56L36,56L34,59z"/>
-            <path android:fillColor="#2F80ED"  android:pathData="M57,38a13,16 0 1,0 26,0a13,16 0 1,0 -26,0z"/>
-            <path android:fillColor="#2F80ED"  android:pathData="M68,54L72,54L70,57z"/>
-            <path android:fillColor="#FFC300"  android:pathData="M38,28a14,17 0 1,0 28,0a14,17 0 1,0 -28,0z"/>
-            <path android:fillColor="#FFC300"  android:pathData="M50,45L54,45L52,48z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.5"  android:pathData="M26,34a3,5 0 1,0 6,0a3,5 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.5"  android:pathData="M44,21a3,5 0 1,0 6,0a3,5 0 1,0 -6,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.5"  android:pathData="M62,32a3,5 0 1,0 6,0a3,5 0 1,0 -6,0z"/>
-            <path android:fillColor="#FF5E62"  android:pathData="M50,92.5C43.5,88.5 45.5,83.75 50,86.5C54.5,83.75 56.5,88.5 50,92.5z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_folk_and_acoustic.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#0B3B2E" android:fillAlpha="0.6"  android:pathData="M0,100L0,78C20,70 34,82 52,76S84,66 100,74L100,100z"/>
-            <path android:fillColor="#5D3A1A"  android:pathData="M49,8h2a3,3 0 0,1 3,3v34a3,3 0 0,1 -3,3h-2a3,3 0 0,1 -3,-3v-34a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#3E2410"  android:pathData="M47,4h6a3,3 0 0,1 3,3v4a3,3 0 0,1 -3,3h-6a3,3 0 0,1 -3,-3v-4a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#E0A96D"  android:pathData="M30,62a20,20 0 1,0 40,0a20,20 0 1,0 -40,0z"/>
-            <path android:fillColor="#E0A96D"  android:pathData="M35,42a15,15 0 1,0 30,0a15,15 0 1,0 -30,0z"/>
-            <path android:fillColor="#3E2410"  android:pathData="M43,47a7,7 0 1,0 14,0a7,7 0 1,0 -14,0z"/>
-            <path android:strokeColor="#FFF5E1" android:strokeWidth="1.2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M40.5,47a9.5,9.5 0 1,0 19,0a9.5,9.5 0 1,0 -19,0z"/>
-            <path android:fillColor="#3E2410"  android:pathData="M43,68h14a2,2 0 0,1 2,2v0a2,2 0 0,1 -2,2h-14a2,2 0 0,1 -2,-2v0a2,2 0 0,1 2,-2z"/>
-            <path android:strokeColor="#FFF5E1" android:strokeWidth="0.6" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M48.5,10L48.5,68M51.5,10L51.5,68"/>
-            <path android:fillColor="#B9F6CA" android:fillAlpha="0.85"  android:pathData="M16,40C12,30 20,22 28,22C28,32 22,38 16,40z"/>
-            <path android:fillColor="#B9F6CA" android:fillAlpha="0.85"  android:pathData="M84,30C88,20 80,12 72,12C72,22 78,28 84,30z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M82,49.5L83.26,52.74L86.5,54L83.26,55.26L82,58.5L80.74,55.26L77.5,54L80.74,52.74z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_gaming.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#00E5FF" android:strokeWidth="2" android:strokeAlpha="0.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M10,16L22,16M10,16L10,28M90,84L78,84M90,84L90,72"/>
-            <path android:fillColor="#ECEFF4"  android:pathData="M28,36L72,36C84,36 92,48 92,62C92,72 86,76 80,76C74,76 70,70 66,64L34,64C30,70 26,76 20,76C14,76 8,72 8,62C8,48 16,36 28,36z"/>
-            <path android:fillColor="#2B2B45"  android:pathData="M23.5,46h3a1.5,1.5 0 0,1 1.5,1.5v13a1.5,1.5 0 0,1 -1.5,1.5h-3a1.5,1.5 0 0,1 -1.5,-1.5v-13a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#2B2B45"  android:pathData="M18.5,51h13a1.5,1.5 0 0,1 1.5,1.5v3a1.5,1.5 0 0,1 -1.5,1.5h-13a1.5,1.5 0 0,1 -1.5,-1.5v-3a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#FF4F8B"  android:pathData="M66.4,46a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:fillColor="#00E5FF"  android:pathData="M74.4,53a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M58.4,53a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:fillColor="#69F0AE"  android:pathData="M66.4,60a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0z"/>
-            <path android:fillColor="#2B2B45"  android:pathData="M44.5,46h2a1.5,1.5 0 0,1 1.5,1.5v0a1.5,1.5 0 0,1 -1.5,1.5h-2a1.5,1.5 0 0,1 -1.5,-1.5v0a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#2B2B45"  android:pathData="M53.5,46h2a1.5,1.5 0 0,1 1.5,1.5v0a1.5,1.5 0 0,1 -1.5,1.5h-2a1.5,1.5 0 0,1 -1.5,-1.5v0a1.5,1.5 0 0,1 1.5,-1.5z"/>
-            <path android:fillColor="#FF4FD8" android:fillAlpha="0.9"  android:pathData="M80,15L81.4,18.6L85,20L81.4,21.4L80,25L78.6,21.4L75,20L78.6,18.6z"/>
-            <path android:fillColor="#00E5FF" android:fillAlpha="0.8"  android:pathData="M18,82L19.12,84.88L22,86L19.12,87.12L18,90L16.88,87.12L14,86L16.88,84.88z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_halloween.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFF3C4"  android:pathData="M65,22a11,11 0 1,0 22,0a11,11 0 1,0 -22,0z"/>
-            <path android:fillColor="#2B0A3D" android:fillAlpha="0.0"  android:pathData="M70,19a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z"/>
-            <path android:fillColor="#120018"  android:pathData="M14,24C18,20 22,22 24,26C26,22 30,22 32,24C30,24 28,26 28,30C26,28 22,28 20,30C20,26 18,24 14,24z"/>
-            <path android:strokeColor="#3E6B1F" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,30C50,24 54,20 58,18"/>
-            <path android:fillColor="#FF8F00"  android:pathData="M18,60a32,26 0 1,0 64,0a32,26 0 1,0 -64,0z"/>
-            <path android:fillColor="#FFA726" android:fillAlpha="0.55"  android:pathData="M26,60a12,25 0 1,0 24,0a12,25 0 1,0 -24,0z"/>
-            <path android:fillColor="#FFA726" android:fillAlpha="0.55"  android:pathData="M50,60a12,25 0 1,0 24,0a12,25 0 1,0 -24,0z"/>
-            <path android:fillColor="#3A0D00"  android:pathData="M34,54L44,54L39,46z"/>
-            <path android:fillColor="#3A0D00"  android:pathData="M56,54L66,54L61,46z"/>
-            <path android:fillColor="#3A0D00"  android:pathData="M47,62L53,62L50,57z"/>
-            <path android:fillColor="#3A0D00"  android:pathData="M30,66L36,72L42,68L50,74L58,68L64,72L70,66C66,78 58,82 50,82C42,82 34,78 30,66z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_hanukkah.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.08"  android:pathData="M16,40a34,34 0 1,0 68,0a34,34 0 1,0 -68,0z"/>
-            <path android:strokeColor="#FFC107" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M14,46C14,62 30,70 50,70C70,70 86,62 86,46M23,46C23,58 36,64 50,64C64,64 77,58 77,46M32,46C32,54 40,58 50,58C60,58 68,54 68,46M41,46C41,50 45,52 50,52C55,52 59,50 59,46"/>
-            <path android:strokeColor="#FFC107" android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,46L50,84"/>
-            <path android:fillColor="#FFC107"  android:pathData="M39,82h22a3,3 0 0,1 3,3v0a3,3 0 0,1 -3,3h-22a3,3 0 0,1 -3,-3v0a3,3 0 0,1 3,-3z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M11.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M20.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M29.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M38.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M47.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M56.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M65.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M74.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M83.6,44h4.8a1.2,1.2 0 0,1 1.2,1.2v0.6a1.2,1.2 0 0,1 -1.2,1.2h-4.8a1.2,1.2 0 0,1 -1.2,-1.2v-0.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M13,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M14,21C18,26 17,31 14,31C11,31 10,26 14,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M22,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M23,21C27,26 26,31 23,31C20,31 19,26 23,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M31,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M32,21C36,26 35,31 32,31C29,31 28,26 32,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M40,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M41,21C45,26 44,31 41,31C38,31 37,26 41,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M49,24h2a1.2,1.2 0 0,1 1.2,1.2v19.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-19.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M50,13C54,18 53,23 50,23C47,23 46,18 50,13z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M58,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M59,21C63,26 62,31 59,31C56,31 55,26 59,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M67,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M68,21C72,26 71,31 68,31C65,31 64,26 68,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M76,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M77,21C81,26 80,31 77,31C74,31 73,26 77,21z"/>
-            <path android:fillColor="#FFFFFF"  android:pathData="M85,32h2a1.2,1.2 0 0,1 1.2,1.2v11.6a1.2,1.2 0 0,1 -1.2,1.2h-2a1.2,1.2 0 0,1 -1.2,-1.2v-11.6a1.2,1.2 0 0,1 1.2,-1.2z"/>
-            <path android:fillColor="#FFD54F"  android:pathData="M86,21C90,26 89,31 86,31C83,31 82,26 86,21z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M86,10L87.12,12.88L90,14L87.12,15.12L86,18L84.88,15.12L82,14L84.88,12.88z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.7"  android:pathData="M12,80.5L12.98,83.02L15.5,84L12.98,84.98L12,87.5L11.02,84.98L8.5,84L11.02,83.02z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_j_pop.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#E53935"  android:pathData="M24,46a26,26 0 1,0 52,0a26,26 0 1,0 -52,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.0"  android:pathData="M24,46a26,26 0 1,0 52,0a26,26 0 1,0 -52,0z"/>
-            <path android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeAlpha="0.7" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6,86C24,80 34,90 50,84S80,78 96,84"/>
-            <group android:rotation="0" android:pivotX="24" android:pivotY="26">
-              <path android:fillColor="#FFFFFF"  android:pathData="M18.12,18.3a5.88,7.7 0 1,0 11.76,0a5.88,7.7 0 1,0 -11.76,0z"/>
-            </group>
-            <group android:rotation="72" android:pivotX="24" android:pivotY="26">
-              <path android:fillColor="#FFFFFF"  android:pathData="M18.12,18.3a5.88,7.7 0 1,0 11.76,0a5.88,7.7 0 1,0 -11.76,0z"/>
-            </group>
-            <group android:rotation="144" android:pivotX="24" android:pivotY="26">
-              <path android:fillColor="#FFFFFF"  android:pathData="M18.12,18.3a5.88,7.7 0 1,0 11.76,0a5.88,7.7 0 1,0 -11.76,0z"/>
-            </group>
-            <group android:rotation="216" android:pivotX="24" android:pivotY="26">
-              <path android:fillColor="#FFFFFF"  android:pathData="M18.12,18.3a5.88,7.7 0 1,0 11.76,0a5.88,7.7 0 1,0 -11.76,0z"/>
-            </group>
-            <group android:rotation="288" android:pivotX="24" android:pivotY="26">
-              <path android:fillColor="#FFFFFF"  android:pathData="M18.12,18.3a5.88,7.7 0 1,0 11.76,0a5.88,7.7 0 1,0 -11.76,0z"/>
-            </group>
-            <path android:fillColor="#FF6F91"  android:pathData="M20.92,26a3.08,3.08 0 1,0 6.16,0a3.08,3.08 0 1,0 -6.16,0z"/>
-            <group android:rotation="0" android:pivotX="78" android:pivotY="70">
-              <path android:fillColor="#FFE3EC"  android:pathData="M73.38,63.95a4.62,6.05 0 1,0 9.24,0a4.62,6.05 0 1,0 -9.24,0z"/>
-            </group>
-            <group android:rotation="72" android:pivotX="78" android:pivotY="70">
-              <path android:fillColor="#FFE3EC"  android:pathData="M73.38,63.95a4.62,6.05 0 1,0 9.24,0a4.62,6.05 0 1,0 -9.24,0z"/>
-            </group>
-            <group android:rotation="144" android:pivotX="78" android:pivotY="70">
-              <path android:fillColor="#FFE3EC"  android:pathData="M73.38,63.95a4.62,6.05 0 1,0 9.24,0a4.62,6.05 0 1,0 -9.24,0z"/>
-            </group>
-            <group android:rotation="216" android:pivotX="78" android:pivotY="70">
-              <path android:fillColor="#FFE3EC"  android:pathData="M73.38,63.95a4.62,6.05 0 1,0 9.24,0a4.62,6.05 0 1,0 -9.24,0z"/>
-            </group>
-            <group android:rotation="288" android:pivotX="78" android:pivotY="70">
-              <path android:fillColor="#FFE3EC"  android:pathData="M73.38,63.95a4.62,6.05 0 1,0 9.24,0a4.62,6.05 0 1,0 -9.24,0z"/>
-            </group>
-            <path android:fillColor="#E53935"  android:pathData="M75.58,70a2.42,2.42 0 1,0 4.84,0a2.42,2.42 0 1,0 -4.84,0z"/>
-            <group android:rotation="0" android:pivotX="70" android:pivotY="18">
-              <path android:fillColor="#FFFFFF"  android:pathData="M67.06,14.15a2.94,3.85 0 1,0 5.88,0a2.94,3.85 0 1,0 -5.88,0z"/>
-            </group>
-            <group android:rotation="72" android:pivotX="70" android:pivotY="18">
-              <path android:fillColor="#FFFFFF"  android:pathData="M67.06,14.15a2.94,3.85 0 1,0 5.88,0a2.94,3.85 0 1,0 -5.88,0z"/>
-            </group>
-            <group android:rotation="144" android:pivotX="70" android:pivotY="18">
-              <path android:fillColor="#FFFFFF"  android:pathData="M67.06,14.15a2.94,3.85 0 1,0 5.88,0a2.94,3.85 0 1,0 -5.88,0z"/>
-            </group>
-            <group android:rotation="216" android:pivotX="70" android:pivotY="18">
-              <path android:fillColor="#FFFFFF"  android:pathData="M67.06,14.15a2.94,3.85 0 1,0 5.88,0a2.94,3.85 0 1,0 -5.88,0z"/>
-            </group>
-            <group android:rotation="288" android:pivotX="70" android:pivotY="18">
-              <path android:fillColor="#FFFFFF"  android:pathData="M67.06,14.15a2.94,3.85 0 1,0 5.88,0a2.94,3.85 0 1,0 -5.88,0z"/>
-            </group>
-            <path android:fillColor="#FF6F91"  android:pathData="M68.46,18a1.54,1.54 0 1,0 3.08,0a1.54,1.54 0 1,0 -3.08,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.9"  android:pathData="M20,67L21.4,70.6L25,72L21.4,73.4L20,77L18.6,73.4L15,72L18.6,70.6z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_k_pop.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.12"  android:pathData="M20,36a30,30 0 1,0 60,0a30,30 0 1,0 -60,0z"/>
-            <group android:rotation="-20" android:pivotX="50" android:pivotY="55">
-              <path android:fillColor="#2B1055"  android:pathData="M50,50h0a4,4 0 0,1 4,4v32a4,4 0 0,1 -4,4h0a4,4 0 0,1 -4,-4v-32a4,4 0 0,1 4,-4z"/>
-              <path android:fillColor="#E0E0E0"  android:pathData="M46,50h8a3,3 0 0,1 3,3v2a3,3 0 0,1 -3,3h-8a3,3 0 0,1 -3,-3v-2a3,3 0 0,1 3,-3z"/>
-              <path android:fillColor="#FFFFFF"  android:pathData="M30,34a20,20 0 1,0 40,0a20,20 0 1,0 -40,0z"/>
-              <path android:fillColor="#FF4FAE"  android:pathData="M50,45.8C34.4,36.2 39.2,24.8 50,31.4C60.8,24.8 65.6,36.2 50,45.8z"/>
-              <path android:fillColor="#FFFFFF" android:fillAlpha="0.6"  android:pathData="M39,26a4,6 0 1,0 8,0a4,6 0 1,0 -8,0z"/>
-            </group>
-            <path android:fillColor="#FFFFFF"  android:pathData="M82,13L83.96,18.04L89,20L83.96,21.96L82,27L80.04,21.96L75,20L80.04,18.04z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"  android:pathData="M18,21L19.4,24.6L23,26L19.4,27.4L18,31L16.6,27.4L13,26L16.6,24.6z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.75"  android:pathData="M82,69.5L83.26,72.74L86.5,74L83.26,75.26L82,78.5L80.74,75.26L77.5,74L80.74,72.74z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M17.8,70a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0z"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.8"  android:pathData="M70.2,46a1.8,1.8 0 1,0 3.6,0a1.8,1.8 0 1,0 -3.6,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_mandopop_cantopop.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FFD54F" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M50,0L50,22"/>
-            <path android:fillColor="#FFC107"  android:pathData="M44,20h12a2,2 0 0,1 2,2v2a2,2 0 0,1 -2,2h-12a2,2 0 0,1 -2,-2v-2a2,2 0 0,1 2,-2z"/>
-            <path android:fillColor="#E53935"  android:pathData="M24,50a26,24 0 1,0 52,0a26,24 0 1,0 -52,0z"/>
-            <path android:strokeColor="#B71C1C" android:strokeWidth="2.2" android:strokeAlpha="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M38,28C30,40 30,60 38,72M62,28C70,40 70,60 62,72M50,26L50,74"/>
-            <path android:fillColor="#FFFFFF" android:fillAlpha="0.18"  android:pathData="M39,42a5,10 0 1,0 10,0a5,10 0 1,0 -10,0z"/>
-            <path android:fillColor="#FFC107"  android:pathData="M44,72h12a2,2 0 0,1 2,2v2a2,2 0 0,1 -2,2h-12a2,2 0 0,1 -2,-2v-2a2,2 0 0,1 2,-2z"/>
-            <path android:strokeColor="#FFC107" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M44,78L44,92M50,78L50,95M56,78L56,92"/>
-            <path android:fillColor="#FFC107"  android:pathData="M43,50a7,7 0 1,0 14,0a7,7 0 1,0 -14,0z"/>
-            <path android:fillColor="#FFD54F" android:fillAlpha="0.8"  android:pathData="M16,22a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#FFD54F" android:fillAlpha="0.9"  android:pathData="M82,21L83.4,24.6L87,26L83.4,27.4L82,31L80.6,27.4L77,26L80.6,24.6z"/>
-            <path android:fillColor="#FFD54F" android:fillAlpha="0.7"  android:pathData="M20,76L21.12,78.88L24,80L21.12,81.12L20,84L18.88,81.12L16,80L18.88,78.88z"/>
-            <path android:fillColor="#FFD54F" android:fillAlpha="0.7"  android:pathData="M82,78a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/cvv_metal.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="100dp" android:height="100dp" android:viewportWidth="100" android:viewportHeight="100">
-            <path android:strokeColor="#FF3B3B" android:strokeWidth="1.4" android:strokeAlpha="0.35" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M10,50a40,40 0 1,0 80,0a40,40 0 1,0 -80,0z"/>
-            <path android:fillColor="#E8E8E8"  android:pathData="M50,18C32,18 24,30 24,44C24,54 30,60 34,62L34,72L66,72L66,62C70,60 76,54 76,44C76,30 68,18 50,18z"/>
-            <path android:fillColor="#0A0A0A"  android:pathData="M32,45a7,8 0 1,0 14,0a7,8 0 1,0 -14,0z"/>
-            <path android:fillColor="#0A0A0A"  android:pathData="M54,45a7,8 0 1,0 14,0a7,8 0 1,0 -14,0z"/>
-            <path android:fillColor="#0A0A0A"  android:pathData="M50,52L46,60L54,60z"/>
-            <path android:fillColor="#E8E8E8"  android:pathData="M39,72h22a3,3 0 0,1 3,3v4a3,3 0 0,1 -3,3h-22a3,3 0 0,1 -3,-3v-4a3,3 0 0,1 3,-3z"/>
-            <path android:strokeColor="#0A0A0A" android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M43,72L43,82M50,72L50,82M57,72L57,82"/>
-            <path android:fillColor="#FF3B3B"  android:pathData="M37,45a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#FF3B3B"  android:pathData="M59,45a2,2 0 1,0 4,0a2,2 0 1,0 -4,0z"/>
-            <path android:fillColor="#FF3B3B" android:fillAlpha="0.6"  android:pathData="M14,20L22,26L18,8z"/>
-            <path android:fillColor="#FF3B3B" android:fillAlpha="0.6"  android:pathData="M86,20L78,26L82,8z"/>
-          </vector>
-          ENDFILE
-          cat > app/src/main/res/drawable/ic_download.xml <<'ENDFILE'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
-            <path android:fillColor="#FFFFFF" android:pathData="M19,9h-4V3H9v6H5l7,7 7,-7zM5,18v2h14v-2H5z"/>
-          </vector>
           ENDFILE
           curl -fL -o app/src/main/assets/yamnet.tflite https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite
       - name: Build APK
